@@ -3,3 +3,4 @@ Diese Zeile habe ich auf meinem Computer geändert.
 Diese Zeile habe ich auf GitHub geändert.
 Kontakt: Max Mustermann
 Ich lerne Git mit Visual Studio Code.
+VS Code zeigt mir Git direkt im Editor.
