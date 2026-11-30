@@ -7,4 +7,4 @@
 
 ## Kaputter Link
 
-- [Testseite](https://httpstat.us/404)
+- [Testseite](https://www.google.com)
