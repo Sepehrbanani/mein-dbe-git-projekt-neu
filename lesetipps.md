@@ -7,4 +7,4 @@
 
 ## Kaputter Link
 
-- [Testseite](https://example.com/diese-seite-existiert-nicht-12345)
+- [Testseite](https://httpstat.us/404)
