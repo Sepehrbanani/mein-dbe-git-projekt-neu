@@ -1,0 +1,10 @@
+stages:
+  - test
+
+link-checker:
+  stage: test
+  image:
+    name: lycheeverse/lychee:latest
+    entrypoint: [""]
+  script:
+    - lychee --verbose --no-progress lesetipps.md
