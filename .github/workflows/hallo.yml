@@ -14,4 +14,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Datum anzeigen
-        run: date
+        run: date        
+      - name: Absichtlich scheitern
+        run: exit 1
